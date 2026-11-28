@@ -8,7 +8,7 @@
     "ratxa": 1.8,
     "radiacio": 0.0,
     "uv": 0.0,
-    "cobertura": 92.0,
+    "cobertura": 70.0,
     "base_nuvols": 300.0
   },
   "pluja": {
@@ -29,16 +29,16 @@
   "astronomia": {
     "fase_lluna": "Gibosa minvant",
     "icona_lluna": "mdi:moon-waning-gibbous",
-    "illuminacio_lluna": 77.6569808326692,
+    "illuminacio_lluna": 77.6501976126284,
     "sortida_sol": "2026-11-29T06:54:16.289167+00:00",
     "posta_sol": "2026-11-29T16:25:08.637007+00:00"
   },
   "prediccio": {
-    "pluja": 6,
+    "pluja": 1,
     "tempesta": 3,
     "neu": 0
   },
-  "condicio": "Molt ennuvolat",
-  "icona": "overcast.svg",
-  "actualitzacio": "2026-11-28T19:55:54.521838+01:00"
+  "condicio": "Ennuvolat",
+  "icona": "partly-cloudy-night.svg",
+  "actualitzacio": "2026-11-28T19:56:24.520327+01:00"
 }
