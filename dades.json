@@ -16,20 +16,20 @@
     "hora": 0.0,
     "avui": 0.0,
     "ahir": 0,
-    "setmana": 4.3,
+    "setmana": 0.0,
     "mes": 52.5,
     "any": 704.6
   },
   "maxims": {
     "rati_pluja": 0.0,
-    "vent": 9.0,
-    "ratxa": 13.0,
-    "humitat": 90.0
+    "vent": 0.4,
+    "ratxa": 0.0,
+    "humitat": 80.0
   },
   "astronomia": {
     "fase_lluna": "Gibosa minvant",
     "icona_lluna": "mdi:moon-waning-gibbous",
-    "illuminacio_lluna": 65.4065437510499,
+    "illuminacio_lluna": 65.3988835711697,
     "sortida_sol": "2026-11-30T06:55:20.243725+00:00",
     "posta_sol": "2026-11-30T16:24:48.594731+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Cobert",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-11-29T23:59:58.616019+01:00"
+  "actualitzacio": "2026-11-30T00:00:28.616965+01:00"
 }
