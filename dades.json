@@ -1,11 +1,11 @@
 {
   "actual": {
-    "temperatura": 11.7,
-    "sensacio": 11.7,
+    "temperatura": 11.6,
+    "sensacio": 11.6,
     "humitat": 78.0,
-    "pressio": 1025.3,
-    "vent": 0.0,
-    "ratxa": 0.0,
+    "pressio": 1025.4,
+    "vent": 1.1,
+    "ratxa": 1.8,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 93.0,
@@ -35,10 +35,10 @@
   },
   "prediccio": {
     "pluja": 15,
-    "tempesta": 3,
+    "tempesta": 2,
     "neu": 0
   },
   "condicio": "Molt ennuvolat",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-11-30T05:59:29.788167+01:00"
+  "actualitzacio": "2026-11-30T05:59:59.789499+01:00"
 }
