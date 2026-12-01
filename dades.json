@@ -1,12 +1,12 @@
 {
   "actual": {
-    "temperatura": 13.6,
-    "sensacio": 13.6,
+    "temperatura": 13.5,
+    "sensacio": 13.5,
     "humitat": 76.0,
     "pressio": 1025.6,
-    "vent": 0.4,
-    "ratxa": 0.0,
-    "radiacio": 4.6,
+    "vent": 1.4,
+    "ratxa": 1.8,
+    "radiacio": 4.43,
     "uv": 0.0,
     "cobertura": 92.0,
     "base_nuvols": 512.0
@@ -40,5 +40,5 @@
   },
   "condicio": "Molt ennuvolat",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-12-01T17:11:37.062236+01:00"
+  "actualitzacio": "2026-12-01T17:12:07.109031+01:00"
 }
