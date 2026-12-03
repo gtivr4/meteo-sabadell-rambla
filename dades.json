@@ -2,14 +2,14 @@
   "actual": {
     "temperatura": 10.9,
     "sensacio": 10.9,
-    "humitat": 81.0,
-    "pressio": 1031.6,
-    "vent": 0.0,
+    "humitat": 80.0,
+    "pressio": 1031.7,
+    "vent": 0.4,
     "ratxa": 0.0,
-    "radiacio": 103.83,
+    "radiacio": 104.93,
     "uv": 1.0,
     "cobertura": 98.0,
-    "base_nuvols": 388.0
+    "base_nuvols": 413.0
   },
   "pluja": {
     "rati": 0.0,
@@ -34,11 +34,11 @@
     "posta_sol": "2026-12-03T16:24:02.295544+00:00"
   },
   "prediccio": {
-    "pluja": 6,
-    "tempesta": 2,
+    "pluja": 5,
+    "tempesta": 0,
     "neu": 0
   },
   "condicio": "Cobert",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-12-03T10:23:45.138861+01:00"
+  "actualitzacio": "2026-12-03T10:24:15.139621+01:00"
 }
