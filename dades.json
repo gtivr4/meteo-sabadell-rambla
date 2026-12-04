@@ -3,7 +3,7 @@
     "temperatura": 10.2,
     "sensacio": 10.2,
     "humitat": 83.0,
-    "pressio": 1031.5,
+    "pressio": 1031.4,
     "vent": 0.0,
     "ratxa": 0.0,
     "radiacio": 0.0,
@@ -35,10 +35,10 @@
   },
   "prediccio": {
     "pluja": 14,
-    "tempesta": 65,
+    "tempesta": 0,
     "neu": 0
   },
-  "condicio": "Possibilitat de tempesta",
-  "icona": "thunderstorms-night.svg",
-  "actualitzacio": "2026-12-04T03:53:48.108351+01:00"
+  "condicio": "Cobert",
+  "icona": "overcast.svg",
+  "actualitzacio": "2026-12-04T03:54:18.102295+01:00"
 }
