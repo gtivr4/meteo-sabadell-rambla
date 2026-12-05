@@ -3,10 +3,10 @@
     "temperatura": 9.0,
     "sensacio": 9.0,
     "humitat": 81.0,
-    "pressio": 1029.7,
-    "vent": 4.0,
+    "pressio": 1029.9,
+    "vent": 1.4,
     "ratxa": 5.4,
-    "radiacio": 0.25,
+    "radiacio": 0.28,
     "uv": 0.0,
     "cobertura": 91.0,
     "base_nuvols": 387.0
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Minvant",
     "icona_lluna": "mdi:moon-waning-crescent",
-    "illuminacio_lluna": 12.3641474360327,
+    "illuminacio_lluna": 12.359506840739,
     "sortida_sol": "2026-12-05T07:00:24.175615+00:00",
     "posta_sol": "2026-12-05T16:23:43.065062+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Molt ennuvolat",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-12-05T07:44:44.987232+01:00"
+  "actualitzacio": "2026-12-05T07:45:14.954665+01:00"
 }
