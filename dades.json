@@ -4,8 +4,8 @@
     "sensacio": 8.1,
     "humitat": 81.0,
     "pressio": 1032.5,
-    "vent": 0.0,
-    "ratxa": 0.0,
+    "vent": 0.4,
+    "ratxa": 1.8,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 1.0,
@@ -23,7 +23,7 @@
   "maxims": {
     "rati_pluja": 0.0,
     "vent": 0.4,
-    "ratxa": 0.0,
+    "ratxa": 1.8,
     "humitat": 81.0
   },
   "astronomia": {
@@ -40,5 +40,5 @@
   },
   "condicio": "Cel net",
   "icona": "clear-night.svg",
-  "actualitzacio": "2026-12-07T00:08:55.345155+01:00"
+  "actualitzacio": "2026-12-07T00:09:25.346723+01:00"
 }
