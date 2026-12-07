@@ -4,8 +4,8 @@
     "sensacio": 8.1,
     "humitat": 80.0,
     "pressio": 1034.2,
-    "vent": 1.4,
-    "ratxa": 1.8,
+    "vent": 2.5,
+    "ratxa": 3.6,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 100.0,
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Lluna nova",
     "icona_lluna": "mdi:moon-new",
-    "illuminacio_lluna": 1.04173697286154,
+    "illuminacio_lluna": 1.04050595103891,
     "sortida_sol": "2026-12-08T07:03:11.799523+00:00",
     "posta_sol": "2026-12-08T16:23:31.811235+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Cobert",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-12-07T23:48:26.997379+01:00"
+  "actualitzacio": "2026-12-07T23:48:57.012549+01:00"
 }
