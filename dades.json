@@ -1,12 +1,12 @@
 {
   "actual": {
-    "temperatura": 11.9,
-    "sensacio": 11.9,
+    "temperatura": 11.8,
+    "sensacio": 11.8,
     "humitat": 58.0,
     "pressio": 1025.2,
-    "vent": 4.7,
+    "vent": 3.6,
     "ratxa": 7.2,
-    "radiacio": 60.81,
+    "radiacio": 59.08,
     "uv": 0.0,
     "cobertura": 64.0,
     "base_nuvols": 1000.0
@@ -29,16 +29,16 @@
   "astronomia": {
     "fase_lluna": "Lluna nova",
     "icona_lluna": "mdi:moon-new",
-    "illuminacio_lluna": 0.584945032948353,
+    "illuminacio_lluna": 0.585775275771344,
     "sortida_sol": "2026-12-10T07:04:56.467388+00:00",
     "posta_sol": "2026-12-09T16:23:32.760329+00:00"
   },
   "prediccio": {
     "pluja": 9,
-    "tempesta": 7,
+    "tempesta": 6,
     "neu": 0
   },
   "condicio": "Mig ennuvolat",
   "icona": "partly-cloudy.svg",
-  "actualitzacio": "2026-12-09T15:33:31.378384+01:00"
+  "actualitzacio": "2026-12-09T15:34:01.384631+01:00"
 }
