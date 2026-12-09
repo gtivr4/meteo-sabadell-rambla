@@ -1,10 +1,10 @@
 {
   "actual": {
-    "temperatura": 6.4,
-    "sensacio": 6.4,
+    "temperatura": 6.5,
+    "sensacio": 6.5,
     "humitat": 72.0,
-    "pressio": 1025.2,
-    "vent": 0.4,
+    "pressio": 1025.4,
+    "vent": 0.0,
     "ratxa": 0.0,
     "radiacio": 0.0,
     "uv": 0.0,
@@ -35,10 +35,10 @@
   },
   "prediccio": {
     "pluja": 1,
-    "tempesta": 1,
+    "tempesta": 0,
     "neu": 0
   },
   "condicio": "Poc ennuvolat",
   "icona": "mostly-clear-night.svg",
-  "actualitzacio": "2026-12-10T00:29:02.346208+01:00"
+  "actualitzacio": "2026-12-10T00:29:32.349008+01:00"
 }
