@@ -4,9 +4,9 @@
     "sensacio": 10.0,
     "humitat": 67.0,
     "pressio": 1025.8,
-    "vent": 0.4,
-    "ratxa": 3.6,
-    "radiacio": 0.37,
+    "vent": 0.0,
+    "ratxa": 1.8,
+    "radiacio": 0.32,
     "uv": 0.0,
     "cobertura": 42.0,
     "base_nuvols": 725.0
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Lluna nova",
     "icona_lluna": "mdi:moon-new",
-    "illuminacio_lluna": 0.695224543201467,
+    "illuminacio_lluna": 0.69615954769236,
     "sortida_sol": "2026-12-10T07:04:56.467388+00:00",
     "posta_sol": "2026-12-10T16:23:36.057121+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Mig ennuvolat",
   "icona": "partly-cloudy-night.svg",
-  "actualitzacio": "2026-12-09T17:38:31.599583+01:00"
+  "actualitzacio": "2026-12-09T17:39:01.593764+01:00"
 }
