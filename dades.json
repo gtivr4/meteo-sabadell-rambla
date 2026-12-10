@@ -2,14 +2,14 @@
   "actual": {
     "temperatura": 6.7,
     "sensacio": 6.7,
-    "humitat": 72.0,
+    "humitat": 71.0,
     "pressio": 1024.8,
-    "vent": 0.7,
-    "ratxa": 1.8,
+    "vent": 3.2,
+    "ratxa": 3.6,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 7.0,
-    "base_nuvols": 588.0
+    "base_nuvols": 612.0
   },
   "pluja": {
     "rati": 0.0,
@@ -22,14 +22,14 @@
   },
   "maxims": {
     "rati_pluja": 0.0,
-    "vent": 2.5,
+    "vent": 3.2,
     "ratxa": 3.6,
     "humitat": 73.0
   },
   "astronomia": {
     "fase_lluna": "Creixent",
     "icona_lluna": "mdi:moon-waxing-crescent",
-    "illuminacio_lluna": 1.21984076428573,
+    "illuminacio_lluna": 1.22116216398378,
     "sortida_sol": "2026-12-10T07:04:56.467388+00:00",
     "posta_sol": "2026-12-10T16:23:36.057121+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Poc ennuvolat",
   "icona": "mostly-clear-night.svg",
-  "actualitzacio": "2026-12-10T01:23:32.449583+01:00"
+  "actualitzacio": "2026-12-10T01:24:02.451606+01:00"
 }
