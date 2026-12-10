@@ -4,9 +4,9 @@
     "sensacio": 10.8,
     "humitat": 63.0,
     "pressio": 1020.0,
-    "vent": 2.2,
+    "vent": 2.9,
     "ratxa": 3.6,
-    "radiacio": 3.43,
+    "radiacio": 3.34,
     "uv": 0.0,
     "cobertura": 3.0,
     "base_nuvols": 850.0
@@ -29,16 +29,16 @@
   "astronomia": {
     "fase_lluna": "Creixent",
     "icona_lluna": "mdi:moon-waxing-crescent",
-    "illuminacio_lluna": 2.86296297667745,
+    "illuminacio_lluna": 2.86506448749361,
     "sortida_sol": "2026-12-11T07:05:46.512423+00:00",
     "posta_sol": "2026-12-10T16:23:36.057121+00:00"
   },
   "prediccio": {
     "pluja": 0,
-    "tempesta": 0,
+    "tempesta": 1,
     "neu": 0
   },
   "condicio": "Cel net",
   "icona": "clear-day.svg",
-  "actualitzacio": "2026-12-10T17:22:42.317065+01:00"
+  "actualitzacio": "2026-12-10T17:23:12.298498+01:00"
 }
