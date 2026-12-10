@@ -3,8 +3,8 @@
     "temperatura": 7.5,
     "sensacio": 7.5,
     "humitat": 70.0,
-    "pressio": 1024.2,
-    "vent": 0.4,
+    "pressio": 1024.0,
+    "vent": 0.0,
     "ratxa": 0.0,
     "radiacio": 0.0,
     "uv": 0.0,
@@ -35,10 +35,10 @@
   },
   "prediccio": {
     "pluja": 3,
-    "tempesta": 1,
+    "tempesta": 2,
     "neu": 0
   },
   "condicio": "Poc ennuvolat",
   "icona": "mostly-clear-night.svg",
-  "actualitzacio": "2026-12-10T02:50:02.623716+01:00"
+  "actualitzacio": "2026-12-10T02:50:32.616568+01:00"
 }
