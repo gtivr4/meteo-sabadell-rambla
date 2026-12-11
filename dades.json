@@ -1,15 +1,15 @@
 {
   "actual": {
-    "temperatura": 8.2,
-    "sensacio": 8.2,
-    "humitat": 76.0,
-    "pressio": 1017.8,
+    "temperatura": 8.1,
+    "sensacio": 8.1,
+    "humitat": 77.0,
+    "pressio": 1017.7,
     "vent": 2.9,
     "ratxa": 5.4,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 75.0,
-    "base_nuvols": 500.0
+    "base_nuvols": 475.0
   },
   "pluja": {
     "rati": 0.0,
@@ -24,7 +24,7 @@
     "rati_pluja": 0.0,
     "vent": 7.9,
     "ratxa": 11.2,
-    "humitat": 76.0
+    "humitat": 77.0
   },
   "astronomia": {
     "fase_lluna": "Creixent",
@@ -40,5 +40,5 @@
   },
   "condicio": "Ennuvolat",
   "icona": "cloudy.svg",
-  "actualitzacio": "2026-12-11T01:36:13.185291+01:00"
+  "actualitzacio": "2026-12-11T01:36:43.202061+01:00"
 }
