@@ -3,10 +3,10 @@
     "temperatura": 12.2,
     "sensacio": 12.2,
     "humitat": 70.0,
-    "pressio": 1020.7,
+    "pressio": 1020.8,
     "vent": 0.4,
-    "ratxa": 1.8,
-    "radiacio": 49.32,
+    "ratxa": 0.0,
+    "radiacio": 49.4,
     "uv": 0.0,
     "cobertura": 51.0,
     "base_nuvols": 662.0
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Creixent",
     "icona_lluna": "mdi:moon-waxing-crescent",
-    "illuminacio_lluna": 11.4873453392126,
+    "illuminacio_lluna": 11.4915175326149,
     "sortida_sol": "2026-12-13T07:07:21.760147+00:00",
     "posta_sol": "2026-12-12T16:23:49.672066+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Mig ennuvolat",
   "icona": "partly-cloudy.svg",
-  "actualitzacio": "2026-12-12T14:54:12.248243+01:00"
+  "actualitzacio": "2026-12-12T14:54:42.243777+01:00"
 }
