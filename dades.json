@@ -2,14 +2,14 @@
   "actual": {
     "temperatura": 11.4,
     "sensacio": 11.4,
-    "humitat": 70.0,
-    "pressio": 1021.6,
-    "vent": 2.2,
+    "humitat": 71.0,
+    "pressio": 1021.3,
+    "vent": 1.1,
     "ratxa": 1.8,
-    "radiacio": 85.51,
+    "radiacio": 94.81,
     "uv": 0.0,
     "cobertura": 97.0,
-    "base_nuvols": 663.0
+    "base_nuvols": 638.0
   },
   "pluja": {
     "rati": 0.0,
@@ -29,16 +29,16 @@
   "astronomia": {
     "fase_lluna": "Creixent",
     "icona_lluna": "mdi:moon-waxing-crescent",
-    "illuminacio_lluna": 10.9999972273065,
+    "illuminacio_lluna": 11.004085764419,
     "sortida_sol": "2026-12-13T07:07:21.760147+00:00",
     "posta_sol": "2026-12-12T16:23:49.672066+00:00"
   },
   "prediccio": {
     "pluja": 14,
-    "tempesta": 2,
+    "tempesta": 3,
     "neu": 0
   },
   "condicio": "Cobert",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-12-12T12:56:12.025390+01:00"
+  "actualitzacio": "2026-12-12T12:56:42.025475+01:00"
 }
