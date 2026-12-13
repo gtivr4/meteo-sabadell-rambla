@@ -1,14 +1,14 @@
 {
   "actual": {
-    "temperatura": 8.6,
-    "sensacio": 8.6,
+    "temperatura": 8.5,
+    "sensacio": 8.5,
     "humitat": 76.0,
     "pressio": 1025.6,
     "vent": 0.0,
     "ratxa": 0.0,
     "radiacio": 0.0,
     "uv": 0.0,
-    "cobertura": 15.0,
+    "cobertura": 3.0,
     "base_nuvols": 500.0
   },
   "pluja": {
@@ -38,7 +38,7 @@
     "tempesta": 0,
     "neu": 0
   },
-  "condicio": "Poc ennuvolat",
-  "icona": "mostly-clear-night.svg",
-  "actualitzacio": "2026-12-13T21:15:45.582916+01:00"
+  "condicio": "Cel net",
+  "icona": "clear-night.svg",
+  "actualitzacio": "2026-12-13T21:16:15.587011+01:00"
 }
