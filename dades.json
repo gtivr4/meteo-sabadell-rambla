@@ -1,15 +1,15 @@
 {
   "actual": {
-    "temperatura": 13.1,
-    "sensacio": 13.1,
-    "humitat": 62.0,
+    "temperatura": 13.0,
+    "sensacio": 13.0,
+    "humitat": 63.0,
     "pressio": 1023.0,
-    "vent": 1.1,
+    "vent": 0.0,
     "ratxa": 1.8,
-    "radiacio": 6.38,
+    "radiacio": 6.13,
     "uv": 0.0,
     "cobertura": 0.0,
-    "base_nuvols": 888.0
+    "base_nuvols": 862.0
   },
   "pluja": {
     "rati": 0.0,
@@ -40,5 +40,5 @@
   },
   "condicio": "Cel net",
   "icona": "clear-day.svg",
-  "actualitzacio": "2026-12-13T17:14:45.149230+01:00"
+  "actualitzacio": "2026-12-13T17:15:15.158391+01:00"
 }
