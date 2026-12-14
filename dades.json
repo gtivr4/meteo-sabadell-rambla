@@ -3,10 +3,10 @@
     "temperatura": 14.0,
     "sensacio": 14.0,
     "humitat": 61.0,
-    "pressio": 1025.1,
-    "vent": 1.4,
-    "ratxa": 5.4,
-    "radiacio": 33.28,
+    "pressio": 1025.0,
+    "vent": 0.7,
+    "ratxa": 3.6,
+    "radiacio": 33.21,
     "uv": 0.0,
     "cobertura": 5.0,
     "base_nuvols": 925.0
@@ -35,10 +35,10 @@
   },
   "prediccio": {
     "pluja": 0,
-    "tempesta": 0,
+    "tempesta": 1,
     "neu": 0
   },
   "condicio": "Poc ennuvolat",
   "icona": "clear-day.svg",
-  "actualitzacio": "2026-12-14T15:50:16.177924+01:00"
+  "actualitzacio": "2026-12-14T15:50:46.183782+01:00"
 }
