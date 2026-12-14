@@ -8,8 +8,8 @@
     "ratxa": 9.4,
     "radiacio": 39.02,
     "uv": 0.0,
-    "cobertura": 16.0,
-    "base_nuvols": 950.0
+    "cobertura": 2.0,
+    "base_nuvols": 987.0
   },
   "pluja": {
     "rati": 0.0,
@@ -29,16 +29,16 @@
   "astronomia": {
     "fase_lluna": "Creixent",
     "icona_lluna": "mdi:moon-waxing-crescent",
-    "illuminacio_lluna": 25.9196469606577,
+    "illuminacio_lluna": 25.9256315787003,
     "sortida_sol": "2026-12-15T07:08:50.212851+00:00",
     "posta_sol": "2026-12-14T16:24:12.589423+00:00"
   },
   "prediccio": {
-    "pluja": 12,
-    "tempesta": 7,
+    "pluja": 7,
+    "tempesta": 3,
     "neu": 0
   },
-  "condicio": "Poc ennuvolat",
-  "icona": "mostly-clear.svg",
-  "actualitzacio": "2026-12-14T14:01:36.605443+01:00"
+  "condicio": "Cel net",
+  "icona": "clear-day.svg",
+  "actualitzacio": "2026-12-14T14:02:06.795359+01:00"
 }
