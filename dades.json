@@ -1,24 +1,24 @@
 {
   "actual": {
-    "temperatura": 0,
-    "sensacio": 0,
-    "humitat": 0,
-    "pressio": 0,
-    "vent": 0,
-    "ratxa": 0,
-    "radiacio": 0,
-    "uv": 0,
-    "cobertura": 0,
-    "base_nuvols": 9999
+    "temperatura": 14.0,
+    "sensacio": 14.0,
+    "humitat": 57.0,
+    "pressio": 1024.9,
+    "vent": 6.1,
+    "ratxa": 7.2,
+    "radiacio": 36.05,
+    "uv": 0.0,
+    "cobertura": 2.0,
+    "base_nuvols": 1050.0
   },
   "pluja": {
-    "rati": 0,
+    "rati": 0.0,
     "hora": 0.0,
-    "avui": 0,
+    "avui": 0.0,
     "ahir": 0,
-    "setmana": 0,
-    "mes": 0,
-    "any": 0
+    "setmana": 0.0,
+    "mes": 0.0,
+    "any": 704.6
   },
   "maxims": {
     "rati_pluja": 0.0,
@@ -27,9 +27,9 @@
     "humitat": 86.0
   },
   "astronomia": {
-    "fase_lluna": "",
+    "fase_lluna": "Creixent",
     "icona_lluna": "mdi:moon-waxing-crescent",
-    "illuminacio_lluna": 26.4034629049873,
+    "illuminacio_lluna": 26.4045404624988,
     "sortida_sol": "2026-12-15T07:08:50.212851+00:00",
     "posta_sol": "2026-12-14T16:24:12.589423+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Cel net",
   "icona": "clear-day.svg",
-  "actualitzacio": "2026-12-14T15:21:44.186442+01:00"
+  "actualitzacio": "2026-12-14T15:22:16.138921+01:00"
 }
