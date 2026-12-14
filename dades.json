@@ -4,11 +4,11 @@
     "sensacio": 5.6,
     "humitat": 84.0,
     "pressio": 1024.7,
-    "vent": 1.1,
+    "vent": 1.4,
     "ratxa": 1.8,
     "radiacio": 0.0,
     "uv": 0.0,
-    "cobertura": 11.0,
+    "cobertura": 70.0,
     "base_nuvols": 312.0
   },
   "pluja": {
@@ -34,11 +34,11 @@
     "posta_sol": "2026-12-14T16:24:12.589423+00:00"
   },
   "prediccio": {
-    "pluja": 4,
-    "tempesta": 0,
-    "neu": 0
+    "pluja": 10,
+    "tempesta": 4,
+    "neu": 1
   },
-  "condicio": "Poc ennuvolat",
-  "icona": "mostly-clear-night.svg",
-  "actualitzacio": "2026-12-14T05:15:46.472706+01:00"
+  "condicio": "Ennuvolat",
+  "icona": "partly-cloudy-night.svg",
+  "actualitzacio": "2026-12-14T05:16:16.478528+01:00"
 }
