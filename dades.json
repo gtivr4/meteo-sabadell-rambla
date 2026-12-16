@@ -1,24 +1,24 @@
 {
   "actual": {
-    "temperatura": 0,
-    "sensacio": 0,
-    "humitat": 0,
-    "pressio": 0,
-    "vent": 0,
-    "ratxa": 0,
-    "radiacio": 0,
-    "uv": 0,
-    "cobertura": 0,
-    "base_nuvols": 9999
+    "temperatura": 6.9,
+    "sensacio": 6.9,
+    "humitat": 81.0,
+    "pressio": 1028.8,
+    "vent": 0.0,
+    "ratxa": 0.0,
+    "radiacio": 43.91,
+    "uv": 0.0,
+    "cobertura": 99.0,
+    "base_nuvols": 375.0
   },
   "pluja": {
-    "rati": 0,
+    "rati": 0.0,
     "hora": 0.0,
-    "avui": 0,
+    "avui": 0.0,
     "ahir": 0,
-    "setmana": 0,
-    "mes": 0,
-    "any": 0
+    "setmana": 0.0,
+    "mes": 0.0,
+    "any": 704.6
   },
   "maxims": {
     "rati_pluja": 0.0,
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Quart creixent",
     "icona_lluna": "mdi:moon-first-quarter",
-    "illuminacio_lluna": 43.2427102316214,
+    "illuminacio_lluna": 43.2439495850832,
     "sortida_sol": "2026-12-17T07:10:11.484325+00:00",
     "posta_sol": "2026-12-16T16:24:44.704877+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Cobert",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-12-16T10:03:33.436651+01:00"
+  "actualitzacio": "2026-12-16T10:04:05.381287+01:00"
 }
