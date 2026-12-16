@@ -4,9 +4,9 @@
     "sensacio": 13.2,
     "humitat": 77.0,
     "pressio": 1024.7,
-    "vent": 0.4,
+    "vent": 0.0,
     "ratxa": 1.8,
-    "radiacio": 0.65,
+    "radiacio": 0.54,
     "uv": 0.0,
     "cobertura": 97.0,
     "base_nuvols": 487.0
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Quart creixent",
     "icona_lluna": "mdi:moon-first-quarter",
-    "illuminacio_lluna": 46.4391416191888,
+    "illuminacio_lluna": 46.4462747298177,
     "sortida_sol": "2026-12-17T07:10:11.484325+00:00",
     "posta_sol": "2026-12-17T16:25:04.168865+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Cobert",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-12-16T17:35:36.448703+01:00"
+  "actualitzacio": "2026-12-16T17:36:06.439958+01:00"
 }
