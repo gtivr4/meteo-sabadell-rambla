@@ -1,24 +1,24 @@
 {
   "actual": {
-    "temperatura": 14.3,
-    "sensacio": 14.3,
-    "humitat": 72.0,
-    "pressio": 1024.7,
-    "vent": 0.4,
-    "ratxa": 3.6,
-    "radiacio": 34.28,
-    "uv": 0.0,
-    "cobertura": 85.0,
-    "base_nuvols": 625.0
+    "temperatura": 0,
+    "sensacio": 0,
+    "humitat": 0,
+    "pressio": 0,
+    "vent": 0,
+    "ratxa": 0,
+    "radiacio": 0,
+    "uv": 0,
+    "cobertura": 0,
+    "base_nuvols": 9999
   },
   "pluja": {
-    "rati": 0.0,
+    "rati": 0,
     "hora": 0.0,
-    "avui": 0.0,
+    "avui": 0,
     "ahir": 0,
-    "setmana": 0.0,
-    "mes": 0.0,
-    "any": 704.6
+    "setmana": 0,
+    "mes": 0,
+    "any": 0
   },
   "maxims": {
     "rati_pluja": 0.0,
@@ -27,18 +27,18 @@
     "humitat": 90.0
   },
   "astronomia": {
-    "fase_lluna": "Quart creixent",
-    "icona_lluna": "mdi:moon-first-quarter",
-    "illuminacio_lluna": 45.9930191556308,
+    "fase_lluna": "",
+    "icona_lluna": "mdi:moon-full",
+    "illuminacio_lluna": 46.0082990578243,
     "sortida_sol": "2026-12-17T07:10:11.484325+00:00",
     "posta_sol": "2026-12-16T16:24:44.704877+00:00"
   },
   "prediccio": {
-    "pluja": 18,
-    "tempesta": 6,
+    "pluja": 0,
+    "tempesta": 0,
     "neu": 0
   },
-  "condicio": "Molt ennuvolat",
-  "icona": "cloudy.svg",
-  "actualitzacio": "2026-12-16T16:33:02.138426+01:00"
+  "condicio": "",
+  "icona": "",
+  "actualitzacio": "2026-12-16T16:34:15.303182+01:00"
 }
