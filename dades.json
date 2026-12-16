@@ -2,14 +2,14 @@
   "actual": {
     "temperatura": 10.2,
     "sensacio": 10.2,
-    "humitat": 89.0,
-    "pressio": 1023.4,
-    "vent": 0.4,
+    "humitat": 90.0,
+    "pressio": 1023.3,
+    "vent": 0.0,
     "ratxa": 0.0,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 85.0,
-    "base_nuvols": 212.0
+    "base_nuvols": 200.0
   },
   "pluja": {
     "rati": 0.0,
@@ -34,11 +34,11 @@
     "posta_sol": "2026-12-17T16:25:04.168865+00:00"
   },
   "prediccio": {
-    "pluja": 22,
-    "tempesta": 3,
+    "pluja": 23,
+    "tempesta": 6,
     "neu": 0
   },
-  "condicio": "Molt ennuvolat",
+  "condicio": "Boirina",
   "icona": "cloudy.svg",
-  "actualitzacio": "2026-12-16T22:38:53.585956+01:00"
+  "actualitzacio": "2026-12-16T22:39:23.567486+01:00"
 }
