@@ -2,14 +2,14 @@
   "actual": {
     "temperatura": 11.4,
     "sensacio": 11.4,
-    "humitat": 91.0,
+    "humitat": 92.0,
     "pressio": 1011.2,
-    "vent": 1.1,
+    "vent": 0.7,
     "ratxa": 3.6,
-    "radiacio": 11.85,
+    "radiacio": 9.57,
     "uv": 0.0,
     "cobertura": 100.0,
-    "base_nuvols": 175.0
+    "base_nuvols": 163.0
   },
   "pluja": {
     "rati": 1.8,
@@ -24,7 +24,7 @@
     "rati_pluja": 10.8,
     "vent": 5.4,
     "ratxa": 7.2,
-    "humitat": 91.0
+    "humitat": 92.0
   },
   "astronomia": {
     "fase_lluna": "Quart creixent",
@@ -40,5 +40,5 @@
   },
   "condicio": "Pluja feble",
   "icona": "overcast-drizzle.svg",
-  "actualitzacio": "2026-12-17T13:50:31.072057+01:00"
+  "actualitzacio": "2026-12-17T13:51:01.060987+01:00"
 }
