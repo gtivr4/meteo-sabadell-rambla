@@ -1,7 +1,7 @@
 {
   "actual": {
-    "temperatura": 11.4,
-    "sensacio": 11.4,
+    "temperatura": 11.3,
+    "sensacio": 11.3,
     "humitat": 94.0,
     "pressio": 1007.2,
     "vent": 0.0,
@@ -12,13 +12,13 @@
     "base_nuvols": 113.0
   },
   "pluja": {
-    "rati": 1.8,
-    "hora": 1.0,
-    "avui": 26.7,
+    "rati": 3.0,
+    "hora": 1.2,
+    "avui": 26.9,
     "ahir": 0,
-    "setmana": 26.7,
-    "mes": 26.7,
-    "any": 731.3
+    "setmana": 26.9,
+    "mes": 26.9,
+    "any": 731.5
   },
   "maxims": {
     "rati_pluja": 21.6,
@@ -38,7 +38,7 @@
     "tempesta": 7,
     "neu": 0
   },
-  "condicio": "Pluja feble",
-  "icona": "overcast-night-drizzle.svg",
-  "actualitzacio": "2026-12-17T19:44:32.068871+01:00"
+  "condicio": "Pluja moderada",
+  "icona": "overcast-night-rain.svg",
+  "actualitzacio": "2026-12-17T19:45:02.050455+01:00"
 }
