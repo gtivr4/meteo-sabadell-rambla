@@ -6,19 +6,19 @@
     "pressio": 1008.0,
     "vent": 0.0,
     "ratxa": 0.0,
-    "radiacio": 0.31,
+    "radiacio": 0.28,
     "uv": 0.0,
     "cobertura": 100.0,
     "base_nuvols": 113.0
   },
   "pluja": {
-    "rati": 0.0,
-    "hora": 0.3,
-    "avui": 23.9,
+    "rati": 1.2,
+    "hora": 0.5,
+    "avui": 24.1,
     "ahir": 0,
-    "setmana": 23.9,
-    "mes": 23.9,
-    "any": 728.5
+    "setmana": 24.1,
+    "mes": 24.1,
+    "any": 728.7
   },
   "maxims": {
     "rati_pluja": 21.6,
@@ -29,16 +29,16 @@
   "astronomia": {
     "fase_lluna": "Quart creixent",
     "icona_lluna": "mdi:moon-first-quarter",
-    "illuminacio_lluna": 56.8289766534834,
+    "illuminacio_lluna": 56.8362374533311,
     "sortida_sol": "2026-12-18T07:10:49.313469+00:00",
     "posta_sol": "2026-12-18T16:25:25.875969+00:00"
   },
   "prediccio": {
-    "pluja": 85,
+    "pluja": 95,
     "tempesta": 16,
     "neu": 0
   },
-  "condicio": "Boirina",
-  "icona": "overcast.svg",
-  "actualitzacio": "2026-12-17T17:34:01.490185+01:00"
+  "condicio": "Pluja feble",
+  "icona": "overcast-night-drizzle.svg",
+  "actualitzacio": "2026-12-17T17:34:31.500444+01:00"
 }
