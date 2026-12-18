@@ -5,8 +5,8 @@
     "humitat": 77.0,
     "pressio": 1007.8,
     "vent": 0.0,
-    "ratxa": 1.8,
-    "radiacio": 1.11,
+    "ratxa": 0.0,
+    "radiacio": 1.03,
     "uv": 0.0,
     "cobertura": 10.0,
     "base_nuvols": 487.0
@@ -35,10 +35,10 @@
   },
   "prediccio": {
     "pluja": 11,
-    "tempesta": 0,
+    "tempesta": 1,
     "neu": 0
   },
   "condicio": "Poc ennuvolat",
   "icona": "mostly-clear-night.svg",
-  "actualitzacio": "2026-12-18T17:31:34.523071+01:00"
+  "actualitzacio": "2026-12-18T17:32:04.489713+01:00"
 }
