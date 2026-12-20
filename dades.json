@@ -3,10 +3,10 @@
     "temperatura": 9.0,
     "sensacio": 9.0,
     "humitat": 65.0,
-    "pressio": 1000.0,
+    "pressio": 999.9,
     "vent": 1.4,
     "ratxa": 3.6,
-    "radiacio": 4.34,
+    "radiacio": 4.65,
     "uv": 0.0,
     "cobertura": 75.0,
     "base_nuvols": 775.0
@@ -40,5 +40,5 @@
   },
   "condicio": "Ennuvolat",
   "icona": "cloudy.svg",
-  "actualitzacio": "2026-12-20T08:19:09.804072+01:00"
+  "actualitzacio": "2026-12-20T08:19:39.793634+01:00"
 }
