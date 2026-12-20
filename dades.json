@@ -1,15 +1,15 @@
 {
   "actual": {
-    "temperatura": 9.3,
-    "sensacio": 9.3,
-    "humitat": 61.0,
-    "pressio": 999.0,
-    "vent": 1.8,
-    "ratxa": 16.6,
+    "temperatura": 9.4,
+    "sensacio": 8.4,
+    "humitat": 60.0,
+    "pressio": 999.1,
+    "vent": 7.6,
+    "ratxa": 14.8,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 85.0,
-    "base_nuvols": 888.0
+    "base_nuvols": 925.0
   },
   "pluja": {
     "rati": 0.0,
@@ -40,5 +40,5 @@
   },
   "condicio": "Molt ennuvolat",
   "icona": "cloudy.svg",
-  "actualitzacio": "2026-12-20T06:36:09.619342+01:00"
+  "actualitzacio": "2026-12-20T06:36:39.612489+01:00"
 }
