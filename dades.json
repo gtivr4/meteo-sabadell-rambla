@@ -1,15 +1,15 @@
 {
   "actual": {
     "temperatura": 10.0,
-    "sensacio": 9.0,
-    "humitat": 70.0,
-    "pressio": 998.9,
-    "vent": 7.9,
-    "ratxa": 9.4,
+    "sensacio": 8.3,
+    "humitat": 69.0,
+    "pressio": 998.8,
+    "vent": 11.9,
+    "ratxa": 16.6,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 2.0,
-    "base_nuvols": 650.0
+    "base_nuvols": 675.0
   },
   "pluja": {
     "rati": 0.0,
@@ -22,8 +22,8 @@
   },
   "maxims": {
     "rati_pluja": 0.0,
-    "vent": 8.6,
-    "ratxa": 13.0,
+    "vent": 11.9,
+    "ratxa": 16.6,
     "humitat": 80.0
   },
   "astronomia": {
@@ -40,5 +40,5 @@
   },
   "condicio": "Cel net",
   "icona": "clear-night.svg",
-  "actualitzacio": "2026-12-20T01:49:09.093775+01:00"
+  "actualitzacio": "2026-12-20T01:49:39.083391+01:00"
 }
