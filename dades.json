@@ -2,14 +2,14 @@
   "actual": {
     "temperatura": 8.5,
     "sensacio": 8.5,
-    "humitat": 40.0,
+    "humitat": 41.0,
     "pressio": 1015.2,
     "vent": 0.0,
     "ratxa": 0.0,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 1.0,
-    "base_nuvols": 1600.0
+    "base_nuvols": 1562.0
   },
   "pluja": {
     "rati": 0.0,
@@ -35,10 +35,10 @@
   },
   "prediccio": {
     "pluja": 0,
-    "tempesta": 20,
+    "tempesta": 38,
     "neu": 0
   },
-  "condicio": "Activitat elèctrica a la zona",
-  "icona": "thunderstorms.svg",
-  "actualitzacio": "2026-12-22T23:16:58.546077+01:00"
+  "condicio": "Tempesta elèctrica propera",
+  "icona": "thunderstorms-overcast.svg",
+  "actualitzacio": "2026-12-22T23:17:28.546370+01:00"
 }
