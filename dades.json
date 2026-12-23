@@ -3,10 +3,10 @@
     "temperatura": 4.8,
     "sensacio": 4.8,
     "humitat": 66.0,
-    "pressio": 1024.1,
+    "pressio": 1024.0,
     "vent": 0.0,
     "ratxa": 0.0,
-    "radiacio": 26.38,
+    "radiacio": 26.4,
     "uv": 0.0,
     "cobertura": 4.0,
     "base_nuvols": 725.0
@@ -35,10 +35,10 @@
   },
   "prediccio": {
     "pluja": 0,
-    "tempesta": 0,
+    "tempesta": 1,
     "neu": 0
   },
   "condicio": "Cel net",
   "icona": "clear-day.svg",
-  "actualitzacio": "2026-12-23T09:22:05.334201+01:00"
+  "actualitzacio": "2026-12-23T09:22:35.338339+01:00"
 }
