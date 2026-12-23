@@ -2,14 +2,14 @@
   "actual": {
     "temperatura": 8.0,
     "sensacio": 8.0,
-    "humitat": 66.0,
-    "pressio": 1028.9,
+    "humitat": 65.0,
+    "pressio": 1028.7,
     "vent": 0.0,
-    "ratxa": 1.8,
+    "ratxa": 0.0,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 49.0,
-    "base_nuvols": 750.0
+    "base_nuvols": 775.0
   },
   "pluja": {
     "rati": 0.0,
@@ -29,16 +29,16 @@
   "astronomia": {
     "fase_lluna": "Lluna plena",
     "icona_lluna": "mdi:moon-full",
-    "illuminacio_lluna": 99.8708081726918,
+    "illuminacio_lluna": 99.8709768880345,
     "sortida_sol": "2026-12-24T07:13:54.456436+00:00",
     "posta_sol": "2026-12-24T16:28:21.730177+00:00"
   },
   "prediccio": {
-    "pluja": 5,
+    "pluja": 1,
     "tempesta": 3,
     "neu": 0
   },
   "condicio": "Mig ennuvolat",
   "icona": "partly-cloudy-night.svg",
-  "actualitzacio": "2026-12-23T23:40:05.848217+01:00"
+  "actualitzacio": "2026-12-23T23:40:35.842906+01:00"
 }
