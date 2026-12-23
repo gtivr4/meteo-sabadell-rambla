@@ -4,9 +4,9 @@
     "sensacio": 7.2,
     "humitat": 55.0,
     "pressio": 1025.0,
-    "vent": 1.4,
+    "vent": 0.7,
     "ratxa": 1.8,
-    "radiacio": 35.18,
+    "radiacio": 35.11,
     "uv": 0.0,
     "cobertura": 4.0,
     "base_nuvols": 1050.0
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Lluna plena",
     "icona_lluna": "mdi:moon-full",
-    "illuminacio_lluna": 99.3507404399799,
+    "illuminacio_lluna": 99.3519254037187,
     "sortida_sol": "2026-12-24T07:13:54.456436+00:00",
     "posta_sol": "2026-12-23T16:27:47.144674+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Cel net",
   "icona": "clear-day.svg",
-  "actualitzacio": "2026-12-23T10:54:35.532444+01:00"
+  "actualitzacio": "2026-12-23T10:55:05.533641+01:00"
 }
