@@ -2,14 +2,14 @@
   "actual": {
     "temperatura": 9.9,
     "sensacio": 9.9,
-    "humitat": 59.0,
+    "humitat": 60.0,
     "pressio": 1026.0,
     "vent": 0.0,
     "ratxa": 0.0,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 75.0,
-    "base_nuvols": 950.0
+    "base_nuvols": 925.0
   },
   "pluja": {
     "rati": 0.0,
@@ -34,11 +34,11 @@
     "posta_sol": "2026-12-25T16:28:58.344307+00:00"
   },
   "prediccio": {
-    "pluja": 1,
+    "pluja": 8,
     "tempesta": 4,
     "neu": 0
   },
   "condicio": "Ennuvolat",
   "icona": "cloudy.svg",
-  "actualitzacio": "2026-12-25T06:17:13.215859+01:00"
+  "actualitzacio": "2026-12-25T06:17:43.216178+01:00"
 }
