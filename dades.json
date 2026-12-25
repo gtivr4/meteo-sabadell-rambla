@@ -3,9 +3,9 @@
     "temperatura": 15.5,
     "sensacio": 15.5,
     "humitat": 48.0,
-    "pressio": 1024.0,
-    "vent": 0.0,
-    "ratxa": 0.0,
+    "pressio": 1024.1,
+    "vent": 1.1,
+    "ratxa": 1.8,
     "radiacio": 0.02,
     "uv": 0.0,
     "cobertura": 0.0,
@@ -34,11 +34,11 @@
     "posta_sol": "2026-12-26T16:29:36.947727+00:00"
   },
   "prediccio": {
-    "pluja": 1,
+    "pluja": 0,
     "tempesta": 1,
     "neu": 0
   },
   "condicio": "Cel net",
   "icona": "clear-night.svg",
-  "actualitzacio": "2026-12-25T17:57:14.697852+01:00"
+  "actualitzacio": "2026-12-25T17:57:44.693245+01:00"
 }
