@@ -1,15 +1,15 @@
 {
   "actual": {
-    "temperatura": 10.5,
-    "sensacio": 10.5,
-    "humitat": 57.0,
+    "temperatura": 10.6,
+    "sensacio": 10.6,
+    "humitat": 56.0,
     "pressio": 1024.8,
-    "vent": 0.4,
+    "vent": 0.0,
     "ratxa": 0.0,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 99.0,
-    "base_nuvols": 1025.0
+    "base_nuvols": 1050.0
   },
   "pluja": {
     "rati": 0.0,
@@ -40,5 +40,5 @@
   },
   "condicio": "Cobert",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-12-25T23:54:15.297530+01:00"
+  "actualitzacio": "2026-12-25T23:54:45.301938+01:00"
 }
