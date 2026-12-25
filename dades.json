@@ -1,15 +1,15 @@
 {
   "actual": {
-    "temperatura": 16.8,
-    "sensacio": 16.8,
-    "humitat": 38.0,
+    "temperatura": 16.9,
+    "sensacio": 16.9,
+    "humitat": 39.0,
     "pressio": 1023.7,
-    "vent": 1.8,
+    "vent": 1.4,
     "ratxa": 3.6,
-    "radiacio": 67.98,
+    "radiacio": 67.72,
     "uv": 0.0,
     "cobertura": 31.0,
-    "base_nuvols": 1800.0
+    "base_nuvols": 1750.0
   },
   "pluja": {
     "rati": 0.0,
@@ -29,16 +29,16 @@
   "astronomia": {
     "fase_lluna": "Gibosa minvant",
     "icona_lluna": "mdi:moon-waning-gibbous",
-    "illuminacio_lluna": 96.7757274985959,
+    "illuminacio_lluna": 96.7728797927346,
     "sortida_sol": "2026-12-26T07:14:39.404559+00:00",
     "posta_sol": "2026-12-25T16:28:58.344307+00:00"
   },
   "prediccio": {
-    "pluja": 13,
-    "tempesta": 4,
+    "pluja": 14,
+    "tempesta": 8,
     "neu": 0
   },
   "condicio": "Mig ennuvolat",
   "icona": "partly-cloudy.svg",
-  "actualitzacio": "2026-12-25T13:44:44.216485+01:00"
+  "actualitzacio": "2026-12-25T13:45:14.228909+01:00"
 }
