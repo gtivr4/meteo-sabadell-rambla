@@ -2,14 +2,14 @@
   "actual": {
     "temperatura": 15.1,
     "sensacio": 15.1,
-    "humitat": 72.0,
-    "pressio": 1027.9,
+    "humitat": 73.0,
+    "pressio": 1027.6,
     "vent": 0.0,
-    "ratxa": 1.8,
-    "radiacio": 30.69,
+    "ratxa": 0.0,
+    "radiacio": 30.7,
     "uv": 0.0,
     "cobertura": 14.0,
-    "base_nuvols": 625.0
+    "base_nuvols": 600.0
   },
   "pluja": {
     "rati": 0.0,
@@ -24,7 +24,7 @@
     "rati_pluja": 0.0,
     "vent": 5.4,
     "ratxa": 5.4,
-    "humitat": 72.0
+    "humitat": 73.0
   },
   "astronomia": {
     "fase_lluna": "Gibosa minvant",
@@ -40,5 +40,5 @@
   },
   "condicio": "Poc ennuvolat",
   "icona": "mostly-clear.svg",
-  "actualitzacio": "2026-12-26T16:22:17.149348+01:00"
+  "actualitzacio": "2026-12-26T16:22:47.157232+01:00"
 }
