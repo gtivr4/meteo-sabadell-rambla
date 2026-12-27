@@ -1,12 +1,12 @@
 {
   "actual": {
-    "temperatura": 12.6,
-    "sensacio": 12.6,
+    "temperatura": 12.8,
+    "sensacio": 12.8,
     "humitat": 55.0,
     "pressio": 1022.4,
-    "vent": 1.1,
-    "ratxa": 1.8,
-    "radiacio": 141.44,
+    "vent": 2.9,
+    "ratxa": 3.6,
+    "radiacio": 141.0,
     "uv": 1.0,
     "cobertura": 95.0,
     "base_nuvols": 1100.0
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Gibosa minvant",
     "icona_lluna": "mdi:moon-waning-gibbous",
-    "illuminacio_lluna": 83.8087228347222,
+    "illuminacio_lluna": 83.8028006633316,
     "sortida_sol": "2026-12-28T07:15:15.590349+00:00",
     "posta_sol": "2026-12-27T16:30:17.499123+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Cobert",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-12-27T13:52:19.552264+01:00"
+  "actualitzacio": "2026-12-27T13:52:49.562592+01:00"
 }
