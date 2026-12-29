@@ -5,10 +5,10 @@
     "humitat": 75.0,
     "pressio": 1025.1,
     "vent": 0.4,
-    "ratxa": 3.6,
+    "ratxa": 1.8,
     "radiacio": 38.03,
     "uv": 0.0,
-    "cobertura": 100.0,
+    "cobertura": 4.0,
     "base_nuvols": 525.0
   },
   "pluja": {
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Gibosa minvant",
     "icona_lluna": "mdi:moon-waning-gibbous",
-    "illuminacio_lluna": 65.9019670762163,
+    "illuminacio_lluna": 65.8945941889141,
     "sortida_sol": "2026-12-30T07:15:42.842414+00:00",
     "posta_sol": "2026-12-29T16:31:44.271253+00:00"
   },
@@ -38,7 +38,7 @@
     "tempesta": 0,
     "neu": 0
   },
-  "condicio": "Cobert",
-  "icona": "overcast.svg",
-  "actualitzacio": "2026-12-29T09:57:23.827056+01:00"
+  "condicio": "Cel net",
+  "icona": "clear-day.svg",
+  "actualitzacio": "2026-12-29T09:57:53.832397+01:00"
 }
