@@ -1,12 +1,12 @@
 {
   "actual": {
     "temperatura": 9.1,
-    "sensacio": 8.7,
+    "sensacio": 8.4,
     "humitat": 78.0,
     "pressio": 1024.5,
-    "vent": 5.0,
-    "ratxa": 9.4,
-    "radiacio": 4.41,
+    "vent": 6.1,
+    "ratxa": 16.6,
+    "radiacio": 4.72,
     "uv": 0.0,
     "cobertura": 100.0,
     "base_nuvols": 450.0
@@ -23,7 +23,7 @@
   "maxims": {
     "rati_pluja": 0.0,
     "vent": 9.7,
-    "ratxa": 13.0,
+    "ratxa": 16.6,
     "humitat": 79.0
   },
   "astronomia": {
@@ -40,5 +40,5 @@
   },
   "condicio": "Cobert",
   "icona": "overcast.svg",
-  "actualitzacio": "2026-12-29T08:20:53.662943+01:00"
+  "actualitzacio": "2026-12-29T08:21:23.664359+01:00"
 }
