@@ -1,7 +1,7 @@
 {
   "actual": {
-    "temperatura": 7.1,
-    "sensacio": 7.1,
+    "temperatura": 7.0,
+    "sensacio": 7.0,
     "humitat": 81.0,
     "pressio": 1022.8,
     "vent": 0.0,
@@ -36,9 +36,9 @@
   "prediccio": {
     "pluja": 17,
     "tempesta": 4,
-    "neu": 0
+    "neu": 1
   },
   "condicio": "Ennuvolat",
   "icona": "cloudy.svg",
-  "actualitzacio": "2026-12-30T02:04:55.453182+01:00"
+  "actualitzacio": "2026-12-30T02:05:25.449225+01:00"
 }
