@@ -1,15 +1,15 @@
 {
   "actual": {
-    "temperatura": 9.3,
-    "sensacio": 9.3,
-    "humitat": 62.0,
-    "pressio": 1017.0,
-    "vent": 0.7,
+    "temperatura": 9.4,
+    "sensacio": 9.4,
+    "humitat": 63.0,
+    "pressio": 1016.9,
+    "vent": 0.0,
     "ratxa": 1.8,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 0.0,
-    "base_nuvols": 862.0
+    "base_nuvols": 838.0
   },
   "pluja": {
     "rati": 0.0,
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Quart minvant",
     "icona_lluna": "mdi:moon-last-quarter",
-    "illuminacio_lluna": 39.9925343396549,
+    "illuminacio_lluna": 39.9853860390201,
     "sortida_sol": "2027-01-01T07:16:01.027610+00:00",
     "posta_sol": "2027-01-01T16:34:07.903141+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Cel net",
   "icona": "clear-night.svg",
-  "actualitzacio": "2026-12-31T19:59:03.008639+01:00"
+  "actualitzacio": "2026-12-31T19:59:33.011781+01:00"
 }
