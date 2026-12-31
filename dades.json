@@ -1,7 +1,7 @@
 {
   "actual": {
-    "temperatura": 7.0,
-    "sensacio": 7.0,
+    "temperatura": 6.9,
+    "sensacio": 6.9,
     "humitat": 68.0,
     "pressio": 1018.0,
     "vent": 0.0,
@@ -29,16 +29,16 @@
   "astronomia": {
     "fase_lluna": "Minvant",
     "icona_lluna": "mdi:moon-waning-crescent",
-    "illuminacio_lluna": 37.9983114479532,
+    "illuminacio_lluna": 37.9912681823335,
     "sortida_sol": "2027-01-01T07:16:01.027610+00:00",
     "posta_sol": "2027-01-01T16:34:07.903141+00:00"
   },
   "prediccio": {
-    "pluja": 1,
+    "pluja": 0,
     "tempesta": 0,
     "neu": 0
   },
   "condicio": "Cel net",
   "icona": "clear-night.svg",
-  "actualitzacio": "2027-01-01T00:40:03.493942+01:00"
+  "actualitzacio": "2027-01-01T00:40:33.499302+01:00"
 }
