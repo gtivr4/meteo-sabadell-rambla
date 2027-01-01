@@ -3,10 +3,10 @@
     "temperatura": 10.9,
     "sensacio": 10.9,
     "humitat": 50.0,
-    "pressio": 1012.0,
-    "vent": 6.5,
-    "ratxa": 14.8,
-    "radiacio": 61.57,
+    "pressio": 1011.9,
+    "vent": 13.3,
+    "ratxa": 16.6,
+    "radiacio": 61.11,
     "uv": 0.0,
     "cobertura": 100.0,
     "base_nuvols": 1250.0
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Minvant",
     "icona_lluna": "mdi:moon-waning-crescent",
-    "illuminacio_lluna": 31.5746400888944,
+    "illuminacio_lluna": 31.5680192811123,
     "sortida_sol": "2027-01-02T07:16:06.688968+00:00",
     "posta_sol": "2027-01-01T16:34:07.903141+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Cobert",
   "icona": "overcast.svg",
-  "actualitzacio": "2027-01-01T16:19:05.248147+01:00"
+  "actualitzacio": "2027-01-01T16:19:35.268241+01:00"
 }
