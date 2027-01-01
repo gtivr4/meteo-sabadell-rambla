@@ -1,15 +1,15 @@
 {
   "actual": {
-    "temperatura": 10.2,
-    "sensacio": 10.2,
+    "temperatura": 10.3,
+    "sensacio": 10.3,
     "humitat": 59.0,
     "pressio": 1010.8,
-    "vent": 4.0,
-    "ratxa": 9.4,
+    "vent": 1.4,
+    "ratxa": 7.2,
     "radiacio": 0.0,
     "uv": 0.0,
     "cobertura": 98.0,
-    "base_nuvols": 950.0
+    "base_nuvols": 963.0
   },
   "pluja": {
     "rati": 0.0,
@@ -35,10 +35,10 @@
   },
   "prediccio": {
     "pluja": 12,
-    "tempesta": 0,
+    "tempesta": 2,
     "neu": 0
   },
   "condicio": "Cobert",
   "icona": "overcast.svg",
-  "actualitzacio": "2027-01-01T20:37:35.696492+01:00"
+  "actualitzacio": "2027-01-01T20:38:05.700245+01:00"
 }
