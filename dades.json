@@ -4,11 +4,11 @@
     "sensacio": 6.5,
     "humitat": 65.0,
     "pressio": 1017.1,
-    "vent": 0.0,
+    "vent": 0.4,
     "ratxa": 0.0,
     "radiacio": 0.01,
     "uv": 0.0,
-    "cobertura": 14.0,
+    "cobertura": 4.0,
     "base_nuvols": 762.0
   },
   "pluja": {
@@ -35,10 +35,10 @@
   },
   "prediccio": {
     "pluja": 0,
-    "tempesta": 1,
+    "tempesta": 0,
     "neu": 0
   },
-  "condicio": "Poc ennuvolat",
-  "icona": "mostly-clear-night.svg",
-  "actualitzacio": "2027-01-01T07:45:34.302552+01:00"
+  "condicio": "Cel net",
+  "icona": "clear-night.svg",
+  "actualitzacio": "2027-01-01T07:46:04.304676+01:00"
 }
