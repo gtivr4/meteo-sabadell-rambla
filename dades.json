@@ -1,12 +1,12 @@
 {
   "actual": {
-    "temperatura": 15.9,
-    "sensacio": 15.9,
+    "temperatura": 16.0,
+    "sensacio": 16.0,
     "humitat": 54.0,
     "pressio": 1000.5,
-    "vent": 7.9,
-    "ratxa": 14.8,
-    "radiacio": 39.24,
+    "vent": 11.5,
+    "ratxa": 23.8,
+    "radiacio": 39.3,
     "uv": 0.0,
     "cobertura": 28.0,
     "base_nuvols": 1162.0
@@ -29,7 +29,7 @@
   "astronomia": {
     "fase_lluna": "Minvant",
     "icona_lluna": "mdi:moon-waning-crescent",
-    "illuminacio_lluna": 23.3110913916275,
+    "illuminacio_lluna": 23.3052186129384,
     "sortida_sol": "2027-01-03T07:16:10.050936+00:00",
     "posta_sol": "2027-01-02T16:34:59.176069+00:00"
   },
@@ -40,5 +40,5 @@
   },
   "condicio": "Mig ennuvolat",
   "icona": "partly-cloudy.svg",
-  "actualitzacio": "2027-01-02T14:18:38.216777+01:00"
+  "actualitzacio": "2027-01-02T14:19:08.225475+01:00"
 }
